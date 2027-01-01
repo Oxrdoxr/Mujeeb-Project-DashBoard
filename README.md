@@ -148,8 +148,8 @@ Running the dashboard does **not** reproduce the physical Arduino hardware or co
 
 The graduation proposal/report covers the problem, related work, requirements, architecture, prototype development, testing, and proposed improvements.
 
-If the public report is available in this repository, see [Mujeeb Proposal](Mujeeb_Proposal.pdf). Before publishing, remove student IDs or other private information from the public copy.
-
+ see [Mujeeb Proposal](Mujeeb_Proposal.pdf).
+ 
 ## Future Work
 
 - Improve GPS acquisition and location reliability.
