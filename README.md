@@ -56,6 +56,12 @@ Components explored or used across development stages included:
 - Breadboard, wiring, and supporting modules
 - Temperature and smoke sensing capabilities in the broader design
 
+### Hardware Prototype Illustration
+
+![MUJEEB hardware prototype concept](docs/mujeeb-hardware-concept.png)
+
+*Conceptual hardware illustration generated with Microsoft Copilot. This image represents the components explored during development and is not a photograph of the actual MUJEEB prototype.*
+
 ### Prototype behavior
 
 The prototype explored motion-based collision detection, threshold-based alerts, audible warnings, manual cancellation, and GSM SMS notifications. Tests included simulated movement and impact scenarios and individual component checks.
